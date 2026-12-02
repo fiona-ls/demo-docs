@@ -1,0 +1,6 @@
+interface:
+  display_name: "Demo Doc Updater"
+  short_description: "解析半导体设备需求、检索手册影响范围，确认后逐篇协同修改与定稿"
+  default_prompt: "使用 $demo-doc-updater 分析本项目需求并检索文档库，先生成待修改清单，待我确认范围后逐篇协同修改和定稿。"
+policy:
+  allow_implicit_invocation: true
