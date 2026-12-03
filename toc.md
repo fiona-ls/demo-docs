@@ -1,6 +1,6 @@
 # Aster PVD-100 维护与故障处理手册
 
-虚构演示设备，适用于 STD-A、软件 1.4。不得用于真实设备。
+适用于 STD-A、软件 1.4。
 
 - 安全
   - [维修人员与作业授权](src/service-personnel-and-work-authorization.md)
